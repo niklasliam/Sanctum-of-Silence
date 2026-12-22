@@ -1,6 +1,6 @@
-# The Sanctum of Silence Â· Walkthrough
+# The Sanctum of Silence · Walkthrough
 
-[Back to the project](README.md) Â· Full spoilers, including the keypad solution
+[Back to the project](README.md) · Full spoilers, including the keypad solution
 
 You have **20 minutes**. Press **F / L2** for the flashlight and **E / R2** to interact. The dot turns red when you're close enough and aiming at something you can use. Press interact again to put a note down. Push doors and furniture by walking into them.
 
@@ -26,7 +26,7 @@ Backtrack to the maintenance notice. Fit the wheel to the empty mounting point i
 
 Use the key from the maintenance note on the locked patient room near the keypad corridor. Find the daily patient report. Look low beside the bed, near the report, for the third small key. Save it for the last door.
 
-At the keypad, aim at each button individually. Press **7 â†’ 1 â†’ 9 â†’ 2 â†’ 7 â†’ 9**, then **Enter**. If it rejects the code, wait for the display to reset before starting again.
+At the keypad, aim at each button individually. Press **7 → 1 → 9 → 2 → 7 → 9**, then **Enter**. If it rejects the code, wait for the display to reset before starting again.
 
 ## 5. Finish Jim's story
 
